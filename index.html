@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SafelyYou · Prototypes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@16..72,400;16..72,500;16..72,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#3C7163; --teal-dark:#305A4F; --teal-50:#F2F7F5; --teal-100:#E0EEEA;
+    --cream:#FAF7F2; --card:#FFFFFF; --line:#ECE4D8;
+    --ink:#332F2A; --muted:#6B655C;
+  }
+  *{box-sizing:border-box; margin:0; padding:0}
+  body{
+    font-family:'Inter',-apple-system,system-ui,sans-serif;
+    background:var(--cream); color:var(--ink);
+    -webkit-font-smoothing:antialiased; min-height:100vh;
+    display:flex; flex-direction:column; align-items:center;
+    padding:32px 20px 48px;
+  }
+  .serif{font-family:'Newsreader',Georgia,serif}
+  .wrap{width:100%; max-width:880px; margin:0 auto}
+
+  .brand{display:flex; align-items:center; gap:8px; color:var(--teal-dark); font-weight:600; font-size:14px; letter-spacing:.2px}
+  .brand svg{width:20px; height:20px}
+
+  header.hero{margin-top:40px; text-align:center}
+  header.hero h1{font-size:38px; font-weight:500; line-height:1.1; color:#221F1B}
+  header.hero p{margin-top:14px; color:var(--muted); font-size:16px; line-height:1.6; max-width:540px; margin-left:auto; margin-right:auto}
+
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:40px}
+  @media(max-width:680px){ .grid{grid-template-columns:1fr} }
+
+  a.card{
+    display:flex; flex-direction:column; text-decoration:none; color:inherit;
+    background:var(--card); border:1px solid var(--line); border-radius:18px; padding:26px;
+    transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    box-shadow:0 1px 2px rgba(34,31,27,.04);
+  }
+  a.card:hover{ transform:translateY(-3px); box-shadow:0 12px 30px rgba(34,31,27,.10); border-color:#D9CFBE }
+  .ico{width:48px; height:48px; border-radius:14px; background:var(--teal-50); color:var(--teal); display:flex; align-items:center; justify-content:center; margin-bottom:18px}
+  .ico svg{width:24px; height:24px}
+  a.card h2{font-size:20px; font-weight:500; color:#221F1B}
+  a.card .tag{font-size:11px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--teal); margin-bottom:8px}
+  a.card p{margin-top:10px; color:var(--muted); font-size:14.5px; line-height:1.6; flex:1}
+  .open{margin-top:20px; display:inline-flex; align-items:center; gap:6px; color:var(--teal-dark); font-weight:600; font-size:14px}
+  .open svg{width:16px; height:16px; transition:transform .18s ease}
+  a.card:hover .open svg{transform:translateX(3px)}
+
+  footer{margin-top:44px; text-align:center; color:#A39B8E; font-size:12.5px; line-height:1.7}
+  footer .lock{display:inline-flex; align-items:center; gap:6px}
+  footer svg{width:13px; height:13px; vertical-align:-2px}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/></svg>
+      SafelyYou
+    </div>
+
+    <header class="hero">
+      <h1 class="serif">SafelyYou Prototypes</h1>
+      <p>Two front-end prototypes exploring how SafelyYou's fall-detection and care intelligence can build trust with families and prove value to senior-living operators.</p>
+    </header>
+
+    <div class="grid">
+      <a class="card" href="family_trust_dashboard.html">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-9.2-9.1C1.3 7.8 3 5 6 5c1.9 0 3.2 1.1 4 2.3C10.8 6.1 12.1 5 14 5c3 0 4.7 2.8 3.2 5.9C19 15.6 12 20 12 20z"/></svg></div>
+        <div class="tag">Family-facing</div>
+        <h2 class="serif">Family Trust Dashboard</h2>
+        <p>A calm monthly summary of a resident's safety, wellness, and care-team actions — designed to reassure families while protecting privacy. No video is ever shared.</p>
+        <span class="open">Open dashboard <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="card" href="safelyyou_roi_simulator.html">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16M8 16v-4M12 16V8M16 16v-6"/></svg></div>
+        <div class="tag">Operator-facing</div>
+        <h2 class="serif">ROI Simulator</h2>
+        <p>A customized ROI model that translates SafelyYou's published outcomes into a specific community's dollars — built as a sales and renewal tool, with conservative and realized modes.</p>
+        <span class="open">Open simulator <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+
+    <footer>
+      <span class="lock">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>
+        Demonstration prototypes · sample &amp; placeholder data only · not affiliated endorsements
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
